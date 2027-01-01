@@ -32,7 +32,7 @@
 
 <p align="center">
   <img
-    src="https://github-profile-trophy.vercel.app/?username=vanmanhgamingpro-developer&theme=onedark&column=8&no-frame=true&margin-w=15&margin-h=15"
+    src="https://github-trophies.vercel.app/?username=vanmanhgamingpro-developer&theme=onedark&column=8&no-frame=true&margin-w=15&margin-h=15"
     alt="Danh hiệu GitHub"
   />
 </p>
